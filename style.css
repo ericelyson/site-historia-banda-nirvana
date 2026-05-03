@@ -1,114 +1,153 @@
 
-    {
-        margin: 0;
-        padding: 0;
-        box-sizing:border-box;
-    }
+@font-face {
+  font-family: 'onyx';
+  src: url('fontes/onyx.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
 
-body 
-    { 
-        font-family: sans-serif;
-        background-color: #1a1a1a; 
-        color: #e0e0e0;
-        line-height:1.6;
-    }
+body { 
+    background-color: #000000f8;         /* Cor de fundo escura (cinza quase preto) */
+    color: #e0e0e0;                    /* Cor do texto */
+    line-height: 1.6;                  /* Espaçamento vertical entre linhas */
+}
 
-header
-    {
-        background-color: #000;
-        padding: 20px 40px;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        border-bottom: 2px solid #333;
-    }
-
-.logo 
-
-    {
-        font-family: 'Arial Black', sans-serif;
-        font-size: 2.5em;
-        color: #fff;
-    }
-
-nav a 
-
-        {
-            color: #fff;
-            text-decoration: none;
-            font-weight: bold;
-            margin-left: 25px;
-            text-transform: uppercase;
-            transition: color 0.3s ease;
-
-
-        }
+header {
+    background-color: #000;            /* Cor de fundo do cabeçalho */
+    padding: 10px 40px;                /* Espaçamento interno: 20px topo/baixo, 40px laterais */
+    display: flex;                     /* Torna o header um container flexível */
+    justify-content: space-between;    /* Espaça logo e menu para lados opostos */
+    align-items: center;               /* Alinha logo e menu verticalmente */
+    border-width: 1px;
+    border-style: solid;
+    border-color: #303030;
+    border-radius: 1pc;
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.062);
+    font-family: "onyx";
+    font-weight: 700;
+    font-style: normal;
+    font-size: 1em; /* 0px (X), 4px (Y), 8px (Blur), Cor (Preto com 50% de transparência) */
     
-nav a:hover
-        {
-            color: #999;
-        }
-        
+}
 
-h1, h2 
-        {
-            font-family: 'Arial Black', sans-serif;
-            color: #fff;
-            margin-bottom: 20px;
-            text-transform: uppercase;
-        }
+.logo {
+    font-family: "onyx";
+    font-weight: 700;
+    font-style: normal; /* Fonte pesada para o nome "NIRVANA" */
+    letter-spacing: 2px;
+    font-size: 4em;                       /* Tamanho grande do texto */
+    color: #fff;                             /* Cor branca */
+}
 
-h1 
-        {
-            font-size: 2.2em;
-            text-align: center;
-        }
-    
-.container 
-        {
-                max-width: 1200px;
-                margin: 0 auto;
-                padding: 20px;
-        }
+nav a {
+    font-family: 'roboto', sans-serif; /* Fonte para os links do menu */
+    color: #fff;                             /* Cor do texto dos links */
+    text-decoration: none;                   /* Remove o sublinhado padrão */
+    font-weight: bold;                       /* Deixa os links em negrito */
+    margin-left: 25px;                       /* Espaço entre os links */
+    text-transform: uppercase;               /* Transforma texto em maiúsculas */
+    transition: color 0.3s ease;             /* Animação suave ao mudar a cor */
+}
 
-.bio-title 
-        {
-                margin-top: 50px;
-                margin-bottom: 40px;
-                text-align: center;
-                padding: 0 20px:
-        }
-    
-.contente-wrapper
-        {
-            display: flex;
-            gap: 40px;
-            padding: 20px;
-        }
+nav a:hover {
+    color: #999;                             /* Cor dos links ao passar o mouse */
+}
 
-.side-nav
-        {
-            flex: 0 0 200px;
-            background-color: #121212;
-            padding: 20px;
-            border-right: 1px solid #333;
-        }
-        
-.side-nav ul
-        {
-            list-style: none;
-        }
+h1 {
+    font-family: "times new roman", sans-serif; /* Fonte para os títulos */
+    font-weight: 700;
+    font-style: normal;
+    font-size: 150px;  
+    letter-spacing: -2px;                        /* Fonte mais pesada para títulos */
+    color: #fff;                             /* Cor branca dos títulos */
+    margin-bottom: 20px;                     /* Espaço abaixo dos títulos */
+    text-transform: uppercase;               /* Deixa os títulos em maiúsculas */
+}
 
-.side-nav a 
-        {
-            display: block;
-            color: #fff;
-            text-decoration: none;
-            padding: 15px 10px;
-            text-transform: uppercase;
-            font-weight: bold;
-            border-bottom: 1px solid #333;
-            transition: background-color 0.3s ease;
-            font-size: 0.9em;
-        }
+h1 {
+    font-size: 2.2em;                        /* Tamanho maior do título principal */
+    text-align: center;                      /* Centraliza o título principal */
+}
 
+.bio-title {
+    margin-top: 50px;                        /* Espaço acima do título da bio */
+    margin-bottom: 40px;                     /* Espaço abaixo do título da bio */
+    text-align: center;                      /* Centraliza o texto */
+    padding: 0 20px;                         /* Espaço interno lateral */
+}
+
+.contente-wrapper {
+    display: flex;                           /* Coloca os elementos lado a lado */
+    gap: 40px;                               /* Espaço entre os elementos */
+    padding: 20px;                           /* Espaçamento interno */
+}
+
+
+
+.side-nav a {
+    display: block;                          /* Faz cada link ocupar a largura toda */
+    color: #fff;                             /* Cor do texto */
+    text-decoration: none;                   /* Remove sublinhado */
+    padding: 15px 10px;                      /* Espaçamento interno do link */
+    text-transform: uppercase;               /* Deixa em maiúsculas */
+    font-weight: bold;                       /* Negrito */
+    border-bottom: 1px solid #333;           /* Linha de separação entre os links */
+    transition: background-color 0.3s ease;  /* Animação suave ao mudar fundo */
+    font-size: 0.9em;                        /* Tamanho levemente menor da fonte */
+}
+
+img {
+
+    display: block;        /* Faz a imagem se comportar como bloco */
+    margin: 20px auto;     /* Auto nas laterais = centraliza */
+    max-width: 100%;       /* Impede que a imagem ultrapasse o tamanho da tela */
+    height: auto;          /* Mantém a proporção original */
+}
+
+h2 {
+    background-color: #000;
+    color: #bf8e1d;
+    padding: 30px 40px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-transform: uppercase;
+
+    width: 97%; /* soma o padding lateral do section/body */
+    margin-left: -15px;           /* puxa para a esquerda */
+}
+
+p {
+    margin-left: 100px; /* Indenta o parágrafo para criar um recuo */
+    margin-right: 100px; /* Adiciona margem à direita para equilibrar o*/
+    font-family: 'Roboto', sans-serif; /* Define a fonte para os parágrafos */
+
+}
+
+ul {
+
+    margin-left: 100px; /* Indenta a lista para criar um recuo */
+    margin-right: 100px; /* Adiciona margem à direita para equilibrar o layout */ 
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #bf8e1d;
+    color: #000;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 24px;
+    cursor: pointer;
+    display: none; /* Começa escondido */
+    z-index: 1000;  /* Garante que fique por cima de tudo */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    transition: background-color 0.3s ease, transform 0.3s ; /* Animação suave para hover */
+}
+
+.back-to-top:hover {
+    background-color: #999; /* Cor de fundo ao passar o mouse */
+    transform: scale(1.1);  /* Aumenta um pouco o botão ao passar o mouse */
+}
